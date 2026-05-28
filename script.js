@@ -1,13 +1,15 @@
-console.log("Funngro Revamp Loaded Successfully");
+console.log("Funngro Website Loaded");
 
-const cards = document.querySelectorAll('.card, .step-card, .category-card');
+const cards = document.querySelectorAll(".card");
 
-cards.forEach(card => {
-  card.addEventListener('mouseenter', () => {
-    card.style.transform = 'scale(1.03)';
-  });
+cards.forEach((card) => {
 
-  card.addEventListener('mouseleave', () => {
-    card.style.transform = 'scale(1)';
-  });
+card.addEventListener("mouseenter", () => {
+card.style.transform = "translateY(-10px)";
+});
+
+card.addEventListener("mouseleave", () => {
+card.style.transform = "translateY(0px)";
+});
+
 });
